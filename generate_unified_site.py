@@ -733,52 +733,56 @@ def build_full_html():
           </div>
         </div>
 
-        <!-- Hero Executive Portrait Showcase (Only 1 prominent photo) -->
-        <div class="hero-portrait-wrap">
-          <div class="hero-portrait-card">
-            <div class="hero-portrait-image-box">
-              <img src="meryem-portrait.jpg" alt="Meryem El Osmani — Ingénieure IA & Logiciel" class="hero-portrait-img">
-              <div class="hero-portrait-overlay"></div>
-              
-              <div class="hero-portrait-top-badge">
-                <span class="status-pulse-dot"></span>
-                <span>{bi("Stage PFE 2027 · Disponible", "PFE Internship 2027 · Available")}</span>
-              </div>
-
+        <!-- Hero Engineering Profile Card (No Photo) -->
+        <aside class="identity-card-wrap">
+          <div class="identity-card">
+            <div class="identity-badges-row">
               <div class="hero-portrait-master-badge">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
                 <span>{bi("Master IA & Décision", "Master's in AI & Decision")}</span>
               </div>
+              <div class="hero-portrait-top-badge">
+                <span class="status-pulse-dot"></span>
+                <span>{bi("Stage PFE 2027 · Disponible", "PFE Internship 2027 · Available")}</span>
+              </div>
+            </div>
 
-              <div class="hero-portrait-glass-bar">
-                <div class="glass-bar-headline">
-                  <div class="glass-title-badge">
-                    <span class="glass-check">✓</span>
-                    <span class="glass-title">{bi("INGÉNIEURE IA & LOGICIEL", "AI & SOFTWARE ENGINEER")}</span>
-                  </div>
-                  <span class="glass-loc">📍 Meknès</span>
+            <div class="identity-header">
+              <div class="monogram-badge" aria-hidden="true">M<span>EO</span><b>.</b></div>
+              <div class="identity-title-block">
+                <div class="glass-title-badge">
+                  <span class="glass-check">✓</span>
+                  <span class="glass-title">{bi("INGÉNIEURE IA & LOGICIEL", "AI & SOFTWARE ENGINEER")}</span>
                 </div>
-                <p class="glass-sub">{bi("OR-Tools CP-SAT · MLOps & RAG · Architecture Logicielle", "OR-Tools CP-SAT · MLOps & RAG · Full-Stack Systems")}</p>
-                <div class="glass-stats-strip">
-                  <div class="glass-stat">
-                    <strong>9</strong>
-                    <span>{bi("Projets GitHub", "GitHub Projects")}</span>
-                  </div>
-                  <div class="glass-stat-divider"></div>
-                  <div class="glass-stat">
-                    <strong>PFE 2027</strong>
-                    <span>{bi("Disponibilité", "Availability")}</span>
-                  </div>
-                  <div class="glass-stat-divider"></div>
-                  <div class="glass-stat">
-                    <strong>C1 / B2</strong>
-                    <span>{bi("Bilingue", "Bilingual")}</span>
-                  </div>
-                </div>
+                <h3>Meryem El Osmani</h3>
+                <p class="identity-loc">📍 Meknès · meryemelosmani.site</p>
+              </div>
+            </div>
+
+            <div class="identity-focus-box">
+              <span class="identity-focus-label">{bi("SPÉCIALITÉS & ARCHITECTURE", "CORE STACK & FOCUS")}</span>
+              <p class="glass-sub">{bi("OR-Tools CP-SAT · MLOps & RAG · Architecture Logicielle", "OR-Tools CP-SAT · MLOps & RAG · Full-Stack Systems")}</p>
+              <p class="identity-affil">{bi("FSM Meknès · Ex-Team Leader @ Arimas Holdings (Tadbir AI)", "FSM Meknès · Former Team Leader @ Arimas Holdings (Tadbir AI)")}</p>
+            </div>
+
+            <div class="glass-stats-strip">
+              <div class="glass-stat">
+                <strong>9</strong>
+                <span>{bi("Projets GitHub", "GitHub Projects")}</span>
+              </div>
+              <div class="glass-stat-divider"></div>
+              <div class="glass-stat">
+                <strong>PFE 2027</strong>
+                <span>{bi("Disponibilité", "Availability")}</span>
+              </div>
+              <div class="glass-stat-divider"></div>
+              <div class="glass-stat">
+                <strong>C1 / B2</strong>
+                <span>{bi("Bilingue", "Bilingual")}</span>
               </div>
             </div>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
