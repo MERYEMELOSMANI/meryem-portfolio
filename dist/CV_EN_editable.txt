@@ -1,67 +1,79 @@
-Meryem El Osmani
-
-AI & SOFTWARE | GRADUATION INTERNSHIP 2027
-
-Meknès, Morocco | +212 684 836 656 | <link href="mailto:maryamelosmani@gmail.com">maryamelosmani@gmail.com</link>
-
-<link href="https://github.com/MERYEMELOSMANI" color="#2454a5">GitHub: MERYEMELOSMANI</link> | <link href="https://www.linkedin.com/in/meryem-el-osmani-754a56271" color="#2454a5">LinkedIn: Meryem El Osmani</link>
-
-PROFESSIONAL SUMMARY
-
-Master’s student in AI and Optimal Decision Systems, with team leadership and AI/software internship experience at Arimas Holdings and freelance Python/SQL data analysis. I connect modelling, APIs and applications. Seeking a graduation internship in Morocco, February / March to July 2027.
-
+MERYEM EL OSMANI
+GRADUATION INTERNSHIP - AI, DATA & SOFTWARE
+February / March to July 2027 | Morocco
+maryamelosmani@gmail.com · meryemelosmani.site
+GitHub: MERYEMELOSMANI · LinkedIn: Meryem El Osmani
+PROFILE
+Master’s student in Artificial Intelligence and Optimal Decision Systems, with experience as a team leader and AI /
+software engineering intern at Arimas Holdings. My work spans data analysis, machine learning, full-stack applications
+and operations research. Seeking a graduation internship contributing to a data, AI or software project, from
+understanding requirements to technical implementation.
 PROFESSIONAL EXPERIENCE
-
-<b>Arimas Holdings</b> | JUL.-SEP. 2026
-
-Team Leader · AI / Software Engineering Intern
-
-- Team leader within the development team for Tadbir AI, a business management application integrating artificial intelligence capabilities.
-
-- Contributed to AI/software development of a team-built platform for invoicing, customers, inventory and reporting. Environment: Django REST, Next.js, TypeScript, Gemini.
-
-<b>EUMATRIX.eu · Upwork</b> | OCT. 2025-JAN. 2026
-
-Freelance Data Analyst
-
-- Collected targeted datasets for the Danish market; cleaned, transformed and structured data using Python and SQL.
-
-<b>EST · Meknès</b> | APR.-JUN. 2024
-
-Software Development Intern
-
-- Developed a PHP/MySQL application for automatic timetable generation, deployed across three departments.
-
-<b>AREP, Meknès</b> | IT intern, July-August 2023: support, incident resolution and user guides.
-
-SELECTED PROJECTS
-
-<b>ResearchOS</b> | <link href="https://github.com/MERYEMELOSMANI/research-os" color="#2454a5">GitHub</link>
-
-• Document retrieval with Retrieval-Augmented Generation (RAG) and sourced answers; predictive model benchmarking. FastAPI, Next.js, pgvector
-
-<b>Analyste IA multi-agents</b> | <link href="https://github.com/MERYEMELOSMANI/autonomous-ai-data-analyst" color="#2454a5">GitHub</link>
-
-• Design of a 6-agent system to analyze data, verify results, and generate charts and reports. LangGraph, DuckDB, Polars, Gemini
-
-<b>V2C-Sentinel</b> | <link href="https://github.com/MERYEMELOSMANI/V2C-Sentinel" color="#2454a5">GitHub</link>
-
-• CAN (Controller Area Network) intrusion detection under local simulation: constrained confirmation requests and replayed 5G delays. Python, Logistic Regression, Random Forest
-
+Team Leader · AI / Software Engineering Intern | Arimas Holdings
+JUL. - SEP. 2026
+• Team leader within the development team for Tadbir AI, a business management application integrating artificial
+intelligence capabilities.
+• Contributed to software and AI development. The team’s application covers invoicing, customers, inventory, reporting,
+document extraction and AI-assisted data imports.
+Project environment: Python, Django REST Framework, Next.js, TypeScript, Gemini.
+Freelance Data Analyst | EUMATRIX.eu · Upwork
+OCT. 2025 - JAN. 2026
+• Collected targeted datasets for the Danish market; cleaned, transformed and structured data using Python and SQL.
+• Validated data integrity and automated collection workflows; completed a follow-up engagement with the same client.
+Software Development Intern | EST · Meknès
+APR. - JUN. 2024
+• Developed a PHP/MySQL application for automatic timetable generation, deployed across three departments.
+• Produced user and maintenance documentation validated by academic supervisors.
+IT Technician Intern | AREP · Meknès
+JUL. - AUG. 2023
+• Resolved technical incidents and supported internal tools within a multidisciplinary team.
+• Prepared user guides for non-technical staff.
 EDUCATION
+Master’s in Artificial Intelligence & Optimal Decision Systems | 2025 - 2027
+Faculty of Sciences, Meknès · In progress
+Bachelor’s in Intelligent Systems & Operations Research | 2024 - 2025
+Faculty of Sciences, Meknès
+University Diploma of Technology · Computer Engineering | 2022 - 2024
+École Supérieure de Technologie, Meknès
+Meryem El Osmani | Graduation internship 2027 Page 1
 
-<b>2025-2027 | Master’s in Artificial Intelligence & Optimal Decision Systems</b><br/>Faculty of Sciences, Meknès · In progress
-
-<b>2024-2025 | Bachelor’s in Intelligent Systems & Operations Research</b><br/>Faculty of Sciences, Meknès
-
-<b>2022-2024 | University Diploma of Technology · Computer Engineering</b><br/>École Supérieure de Technologie, Meknès
-
-TECHNICAL SKILLS
-
-<b>Data & ML:</b> Python, SQL, Pandas, NumPy, Scikit-learn, OpenCV, MediaPipe.<br/><b>Software & MLOps:</b> Django REST, FastAPI, Flask, Next.js, TypeScript, Git, Docker, DVC, MLflow.<br/><b>Optimisation & visualization:</b> PuLP, linear programming, Streamlit, Plotly, Tableau.
-
-CERTIFICATES & LANGUAGES
-
-<b>Google Cloud Cybersecurity Certificate</b> | Training: Python for Data Science & AI - IBM/Coursera.
-
+MERYEM EL OSMANI
+AI · DATA · SOFTWARE · MLOPS · OPERATIONS RESEARCH
+TECHNICAL PROJECTS
+Pricing Analytics Engine
+Analysis of the public Online Retail II dataset (over one million transactions): RFM segmentation, customer value, ABC-XYZ
+classification, price-demand exploration and forecasts.
+DuckDB, SQL, FastAPI, Prophet, Chart.js
+Customer Churn - MLOps
+Churn prediction pipeline covering data preparation, training, experiment tracking, a prediction API and drift monitoring.
+Scikit-learn, DVC, MLflow, FastAPI, Docker
+Supply Chain Optimization
+Logistics scenario dashboard combining linear programming, multi-objective optimization, Monte Carlo simulation and
+sensitivity analysis.
+Python, PuLP, Streamlit, Plotly
+V2C-Sentinel
+CAN intrusion detection research prototype: local warnings and confirmation under a request budget with replayed 5G delays.
+A locally simulated case study.
+Python, logistic regression, random forest
+Traffic Flow Prediction
+Data preparation and comparison of traffic prediction models: SVR, KNN, decision trees and multiple regression, with web
+visualization.
+Python, Scikit-learn, JavaScript
+Computer Vision Gesture Suite
+Webcam demonstrations for hand tracking, gesture painting, air writing and pinch-based interactions.
+Python, OpenCV, MediaPipe
+Contact Manager
+Contact management application with user login, search, categories, agenda, an AI assistant, email integration and CSV
+export.
+Flask, SQLite, Jinja2, Gemini
+SKILLS USED IN PROJECTS
+Data & visualization: Python, SQL, Pandas, NumPy, Tableau, Excel, Matplotlib, Seaborn.
+Software & MLOps: Django REST, FastAPI, Flask, Next.js, TypeScript, Git, Docker, DVC, MLflow.
+AI & optimization: Scikit-learn, OpenCV, MediaPipe, Gemini, PuLP, linear programming.
+Collaboration: internship team leadership, teamwork and technical documentation.
+CERTIFICATES & TRAINING
+Google Cloud Cybersecurity Certificate - Google Cloud.
+IBM / Coursera: Python for Data Science & AI; Generative AI for Data Analytics; Prompt Engineering Foundations.
+AWS: Technical Essentials. Tableau (Salesforce). NTU: Operations Research: Optimization Algorithms.
 Arabic: Native | French: B2 | English: C1 (EF SET: 74/100)
+Meryem El Osmani | Graduation internship 2027 Page 2

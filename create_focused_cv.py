@@ -32,7 +32,7 @@ for lang in ('fr','en'):
     def sec(t): p(t,heading); story.append(HRFlowable(width='100%',thickness=.5,color=HexColor('#c4cbd3'),spaceAfter=4))
     p('Meryem El Osmani',name)
     p('IA & SOFTWARE | STAGE PFE 2027' if fr else 'AI & SOFTWARE | GRADUATION INTERNSHIP 2027',center)
-    p(('Meknès, Maroc' if fr else 'Meknès, Morocco')+' | +212 684 836 656 | <link href="mailto:maryamelosmani@gmail.com">maryamelosmani@gmail.com</link>',center)
+    p('<link href="mailto:maryamelosmani@gmail.com">maryamelosmani@gmail.com</link>',center)
     p('<link href="https://github.com/MERYEMELOSMANI" color="#2454a5">GitHub: MERYEMELOSMANI</link> | <link href="https://www.linkedin.com/in/meryem-el-osmani-754a56271" color="#2454a5">LinkedIn: Meryem El Osmani</link>',center)
     sec('PROFIL' if fr else 'PROFESSIONAL SUMMARY')
     p('Étudiante en master IA et systèmes de décision optimale, avec une expérience de team leader et d’ingénieure IA / logiciel stagiaire chez Arimas Holdings, ainsi qu’en analyse freelance Python/SQL. Je relie modélisation, API et applications. Recherche de stage PFE au Maroc, de février / mars à juillet 2027.' if fr else 'Master’s student in AI and Optimal Decision Systems, with team leadership and AI/software internship experience at Arimas Holdings and freelance Python/SQL data analysis. I connect modelling, APIs and applications. Seeking a graduation internship in Morocco, February / March to July 2027.')
@@ -67,4 +67,5 @@ for lang in ('fr','en'):
     with pdfplumber.open(path) as pdf:
         print(lang,'pages:',len(pdf.pages))
         for i,page in enumerate(pdf.pages):page.to_image(resolution=120).save(OUT/f'cv-{lang}-{i+1}.png')
+    (ROOT/f'Meryem_El_Osmani_CV_{lang.upper()}_Focused.pdf').write_bytes(path.read_bytes())
 

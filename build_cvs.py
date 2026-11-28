@@ -48,7 +48,7 @@ def build(lang):
   p(text,section);story.append(HRFlowable(width='100%',thickness=.5,color=HexColor('#c6d3df'),spaceAfter=4))
  p('MERYEM EL OSMANI',name);p(c['title'],headline)
  p(c['availability'],style)
- p('Meknès · +212 684 836 656 · <link href="mailto:maryamelosmani@gmail.com">maryamelosmani@gmail.com</link> · <link href="https://meryemelosmani.site" color="#2454bd">meryemelosmani.site</link>',small)
+ p('<link href="mailto:maryamelosmani@gmail.com">maryamelosmani@gmail.com</link> · <link href="https://meryemelosmani.site" color="#2454bd">meryemelosmani.site</link>',small)
  p('<link href="https://github.com/MERYEMELOSMANI" color="#2454bd">GitHub: MERYEMELOSMANI</link> · <link href="https://www.linkedin.com/in/meryem-el-osmani-754a56271" color="#2454bd">LinkedIn: Meryem El Osmani</link>',small)
  sec(c['profileTitle']);p(c['profile'])
  sec(c['expTitle'])
@@ -84,3 +84,6 @@ def build(lang):
 for lang in ['fr','en']:build(lang)
 # Preserve the first version's download URL while replacing its content with the revised French CV.
 (ROOT/'dist/Meryem_El_Osmani_CV.pdf').write_bytes((ROOT/'dist/Meryem_El_Osmani_CV_FR.pdf').read_bytes())
+for lang in ('FR','EN'):
+    (ROOT/f'Meryem_El_Osmani_CV_{lang}.pdf').write_bytes((ROOT/'dist'/f'Meryem_El_Osmani_CV_{lang}.pdf').read_bytes())
+(ROOT/'Meryem_El_Osmani_CV.pdf').write_bytes((ROOT/'dist/Meryem_El_Osmani_CV_FR.pdf').read_bytes())
